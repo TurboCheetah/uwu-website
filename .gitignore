@@ -28,3 +28,7 @@ next-env.d.ts
 
 # Sisyphus planning artifacts
 .sisyphus
+
+# Void deployment state
+.void/
+.void-wrangler.jsonc

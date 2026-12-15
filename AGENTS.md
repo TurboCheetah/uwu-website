@@ -4,12 +4,12 @@ Pragmatic maintainer guide for `uwu.ee`, a quiet CRT landing page for anonymous 
 
 ## Architecture
 
-- Bun 1.4.0 manages a frozen lockfile.
-- Vite 8.2 builds a static TypeScript page from `index.html` and `src/`.
+- Bun 1.4.5 manages a frozen lockfile.
+- Vite 8 builds a static TypeScript page from `index.html` and `src/`.
 - Strict TypeScript 7 uses Bundler module resolution. There is no Next plugin and no `baseUrl`.
 - Plain CSS in `src/style.css` owns the CRT look. Do not add a utility-class CSS config or a component library.
 
-Vercel is configured in `vercel.json` as the Vite preset: frozen Bun install, `bun run build`, and static output from `dist`. Do not infer other hosting behavior.
+Cloudflare Workers Builds deploys `master` through Void's direct Cloudflare target. Build with `bun run build` first. `bun run deploy` publishes the existing `dist` to production. Keep the two web routes in `void.config.ts` and leave mail DNS untouched.
 
 ## Quick commands
 
