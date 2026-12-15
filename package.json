@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "deploy": "void deploy --platform cloudflare --dir dist",
     "preview": "vite preview",
     "test": "bun test --pass-with-no-tests",
     "format": "oxfmt .",
@@ -20,7 +21,11 @@
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "typescript": "7.0.2",
-    "vite": "8.4.2"
+    "vite": "8.4.2",
+    "void": "1.15.0"
+  },
+  "overrides": {
+    "esbuild": "0.28.2"
   },
   "packageManager": "bun@1.4.5"
 }
