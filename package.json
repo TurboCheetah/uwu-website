@@ -16,7 +16,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "@types/node": "26.6.12",
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
@@ -27,5 +27,5 @@
   "overrides": {
     "esbuild": "0.28.2"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
